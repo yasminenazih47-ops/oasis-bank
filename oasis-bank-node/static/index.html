@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>بنك الواحة التعليمي</title>
+  <meta name="description" content="بنك الواحة التعليمي - مشروع تعليمي لنظام مصرفي متكامل">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="/"><img src="/static/images/logo.jpg" alt="بنك الواحة" width="60"></a>
+      <nav class="site-nav" aria-label="التنقل الرئيسي">
+        <a href="#services">الخدمات</a>
+        <a href="#calculator">حاسبة القروض</a>
+        <a href="#branches">الفروع</a>
+        <a href="#contact">تواصل معنا</a>
+      </nav>
+      <span class="spacer"></span>
+      <a class="btn btn-gold btn-sm" href="/online">الخدمات المصرفية عبر الإنترنت</a>
+      <a class="btn btn-ghost btn-sm" style="color:#fff;border-color:rgba(255,255,255,.35)" href="/staff">دخول الموظفين</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h1>خدمات مصرفية بسيطة وآمنة، في أي وقت</h1>
+      <p>افتح حسابك، حوّل أموالك، وتقدّم بطلب قرض من بوابة العملاء الإلكترونية، بينما يدير فريقنا كل شيء من لوحة تحكم متكاملة.</p>
+      <div class="row">
+        <a class="btn btn-gold" href="/online">دخول العملاء</a>
+        <a class="btn btn-ghost" style="color:#fff;border-color:rgba(255,255,255,.4)" href="#calculator">احسب قسط قرضك</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="services">
+    <div class="container">
+      <h2>خدماتنا</h2>
+      <div class="grid grid-3">
+        <div class="card service"><div class="ic" aria-hidden="true">🏦</div><h3>حسابات التوفير والجاري</h3><p class="muted">افتح حسابًا في دقائق وتابع رصيدك وكشف حسابك لحظيًا.</p></div>
+        <div class="card service"><div class="ic" aria-hidden="true">🔁</div><h3>التحويلات الفورية</h3><p class="muted">حوّل بين الحسابات داخل البنك بخطوات بسيطة وإيصال فوري.</p></div>
+        <div class="card service"><div class="ic" aria-hidden="true">💳</div><h3>القروض الشخصية</h3><p class="muted">قدّم طلبك إلكترونيًا وتابع حالته حتى الموافقة والصرف.</p></div>
+        <div class="card service"><div class="ic" aria-hidden="true">🔒</div><h3>أمان متعدد الطبقات</h3><p class="muted">كلمات مرور مشفّرة، جلسات محدودة المدة، وسجل تدقيق لكل عملية.</p></div>
+        <div class="card service"><div class="ic" aria-hidden="true">📊</div><h3>كشف حساب قابل للطباعة</h3><p class="muted">اطلع على آخر معاملاتك واطبع كشف الحساب بضغطة واحدة.</p></div>
+        <div class="card service"><div class="ic" aria-hidden="true">🤝</div><h3>دعم العملاء</h3><p class="muted">راسلنا من الموقع وسيردّ عليك فريق خدمة العملاء.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="calculator">
+    <div class="container">
+      <h2>حاسبة القروض</h2>
+      <div class="grid grid-2" style="align-items:start">
+        <div class="card">
+          <div class="field"><label for="calc-amount">مبلغ القرض (ج.م)</label>
+            <input id="calc-amount" type="number" min="5000" max="1000000" step="1000" value="50000"></div>
+          <div class="field"><label for="calc-months">المدة (بالأشهر)</label>
+            <input id="calc-months" type="number" min="6" max="84" step="1" value="24"></div>
+          <p class="muted" id="calc-rate"></p>
+        </div>
+        <div class="calc-out" aria-live="polite">
+          <span>القسط الشهري التقريبي</span>
+          <strong id="calc-pmt">—</strong>
+          <span id="calc-total" class="muted" style="color:#cfdaee"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="branches">
+    <div class="container">
+      <h2>فروعنا</h2>
+      <div class="grid grid-3" id="branch-list"><p class="muted center">جارٍ التحميل…</p></div>
+    </div>
+  </section>
+
+  <section class="section alt" id="contact">
+    <div class="container" style="max-width:640px">
+      <h2>تواصل معنا</h2>
+      <form id="contact-form" class="card" novalidate>
+        <div class="field"><label for="c-name">الاسم</label><input id="c-name" name="name" required maxlength="80" autocomplete="name"></div>
+        <div class="field"><label for="c-email">البريد الإلكتروني</label><input id="c-email" name="email" type="email" required maxlength="120" autocomplete="email"></div>
+        <div class="field"><label for="c-phone">الهاتف (اختياري)</label><input id="c-phone" name="phone" type="tel" maxlength="20" autocomplete="tel"></div>
+        <div class="field"><label for="c-subject">الموضوع</label><input id="c-subject" name="subject" required maxlength="120"></div>
+        <div class="field"><label for="c-message">الرسالة</label><textarea id="c-message" name="message" rows="4" required minlength="10" maxlength="1000"></textarea></div>
+        <div class="form-error" id="c-error" role="alert"></div>
+        <div class="form-ok" id="c-ok" hidden>تم إرسال رسالتك، سنتواصل معك قريبًا.</div>
+        <button class="btn" type="submit">إرسال</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> بنك الواحة التعليمي — مشروع تعليمي لأغراض أكاديمية فقط، وليس بنكًا حقيقيًا ولا يتعامل بأموال حقيقية.</p>
+    </div>
+  </footer>
+
+  <script src="/static/js/common.js"></script>
+  <script src="/static/js/public.js"></script>
+</body>
+</html>

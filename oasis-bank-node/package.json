@@ -1,0 +1,13 @@
+{
+  "name": "oasis-bank",
+  "version": "1.0.0",
+  "description": "بنك الواحة التعليمي - نظام إدارة بنك متكامل (Node.js بدون مكتبات خارجية)",
+  "main": "server.js",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node --no-warnings server.js",
+    "test": "node --no-warnings --test test/api.test.js"
+  }
+}

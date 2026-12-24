@@ -1,0 +1,12 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Run Bank",
+      "type": "shell",
+      "command": "g++ -std=c++17 -Iinclude src/Utils.cpp src/Password.cpp src/User.cpp src/Account.cpp src/Loan.cpp src/Bank.cpp src/ConsoleUI.cpp src/main.cpp -o oasis-bank; if ($?) { .\\oasis-bank.exe }",
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": []
+    }
+  ]
+}

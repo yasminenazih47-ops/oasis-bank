@@ -1,0 +1,30 @@
+# SQLite database created at runtime by the web app
+bank.db
+bank.db-shm
+bank.db-wal
+*.db
+*.db-shm
+*.db-wal
+
+# C++ data file created at runtime (demo data is re-seeded when missing)
+bank.dat
+bank.dat.tmp
+*.dat.tmp
+
+# Dependencies
+node_modules/
+
+# Build output
+oasis-bank
+oasis-bank.exe
+oasis-tests
+oasis-tests.exe
+*.o
+*.obj
+
+# Editor / OS noise
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.env
